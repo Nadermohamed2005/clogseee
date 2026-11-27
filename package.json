@@ -1,0 +1,9 @@
+{
+  "name": "clogs-eg-storefront",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Static Clogs.eg storefront with a Vercel API route that saves orders to Supabase",
+  "engines": {
+    "node": ">=20"
+  }
+}
